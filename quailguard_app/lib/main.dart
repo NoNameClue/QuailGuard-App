@@ -24,7 +24,7 @@ class QuailGuardApp extends StatelessWidget {
       valueListenable: themeNotifier,
       builder: (_, ThemeMode currentMode, __) {
         return MaterialApp(
-          title: 'QuailGuard Dashboard',
+          title: 'QuailGuards Dashboard',
           debugShowCheckedModeBanner: false,
           themeMode: currentMode,
           theme: ThemeData(
