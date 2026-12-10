@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "917401110957",
+    "project_id": "quailguard",
+    "storage_bucket": "quailguard.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:917401110957:android:ab83dd42fc4da4b20a3924",
+        "android_client_info": {
+          "package_name": "com.example.quailguard_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJeUrqCfsJD-OLpCaUl2YPAVMgKZ-9Q0k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
